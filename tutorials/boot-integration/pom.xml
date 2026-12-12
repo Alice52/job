@@ -52,7 +52,7 @@
         <dependency>
             <artifactId>swagger-annotations</artifactId>
             <groupId>io.swagger</groupId>
-            <version>1.5.21</version>
+            <version>1.6.17</version>
         </dependency>
 
         <!-- lombok -->
